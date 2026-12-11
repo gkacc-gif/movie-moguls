@@ -51,12 +51,12 @@ const EARNINGS = {
   "animal farm":                          6603826,   // Final: Sep 30
   "power ballad":                         3338777,    // Last seen: Jul 21 (off chart — carried forward)
     // Championship round
-  "the hunger games: sunrise on the reaping": 225000000,   // Data as of Nov 23 — OPENED
-  "godzilla minus zero":                109659640,   // Data as of Nov 23
-  "ebenezer":                            78446820,   // Data as of Nov 23
-  "the cat in the hat":                  70219053,   // Data as of Nov 23
-  "focker-in-law":                              0,   // Opens Nov 24
-  "hexed":                                      0    // Opens Nov 25
+ "the hunger games: sunrise on the reaping": 509382644,   // Data as of Dec 11
+  "ebenezer":                           126400142,   // Data as of Dec 11
+  "godzilla minus zero":                122069989,   // Data as of Dec 11
+  "focker-in-law":                       93389655,   // Data as of Dec 11
+  "the cat in the hat":                  87296942,   // Data as of Dec 11
+  "hexed":                               86633196    // Data as of Dec 11
 };
- 
-const LAST_UPDATED = "Nov. 23, 2026";
+
+const LAST_UPDATED = "Dec. 11, 2026";
